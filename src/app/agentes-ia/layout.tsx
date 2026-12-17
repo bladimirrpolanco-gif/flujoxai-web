@@ -12,11 +12,12 @@ export const metadata: Metadata = {
     "automatización de atención al cliente",
     "FlujoxAI agentes",
   ],
+  alternates: { canonical: "/agentes-ia" },
   openGraph: {
     title: "Agentes de IA que atienden tu negocio 24/7 — FlujoxAI",
     description:
       "Agentes conversacionales con IA que responden, califican leads y agendan citas sin intervención humana.",
-    url: "https://flujoxai.com/agentes-ia",
+    url: "/agentes-ia",
     siteName: "FlujoxAI",
   },
 };

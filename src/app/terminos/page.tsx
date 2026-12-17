@@ -4,6 +4,7 @@ import { ArrowLeft } from "lucide-react";
 export const metadata = {
   title: "Términos de Servicio | Flujobot",
   description: "Términos y condiciones de uso de los servicios de Flujobot.",
+  alternates: { canonical: "/terminos" },
 };
 
 export default function TerminosPage() {

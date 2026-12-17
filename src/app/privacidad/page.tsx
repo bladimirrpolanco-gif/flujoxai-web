@@ -4,6 +4,7 @@ import { ArrowLeft } from "lucide-react";
 export const metadata = {
   title: "Política de Privacidad | Flujobot",
   description: "Política de privacidad y tratamiento de datos personales de Flujobot.",
+  alternates: { canonical: "/privacidad" },
 };
 
 export default function PrivacidadPage() {

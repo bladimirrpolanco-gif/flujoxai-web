@@ -10,6 +10,7 @@ export const revalidate = 0;
 export const metadata: Metadata = {
   title: 'Blog | FlujoXAI',
   description: 'Descubre los mejores artículos sobre automatización, IA y desarrollo web para potenciar tu negocio.',
+  alternates: { canonical: '/blog' },
 };
 
 export default async function BlogIndexPage({

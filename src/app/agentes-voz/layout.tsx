@@ -12,11 +12,12 @@ export const metadata: Metadata = {
     "agente de llamadas ia",
     "FlujoxAI voz",
   ],
+  alternates: { canonical: "/agentes-voz" },
   openGraph: {
     title: "Agentes de Voz con IA — FlujoxAI",
     description:
       "Contesta, llama y agenda por teléfono con inteligencia artificial, 24/7.",
-    url: "https://flujoxai.com/agentes-voz",
+    url: "/agentes-voz",
     siteName: "FlujoxAI",
   },
 };

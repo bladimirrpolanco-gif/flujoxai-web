@@ -13,11 +13,12 @@ export const metadata: Metadata = {
     "automatización empresarial",
     "FlujoxAI recursos",
   ],
+  alternates: { canonical: "/recursos" },
   openGraph: {
     title: "Plantillas n8n Gratis — FlujoxAI Recursos",
     description:
       "Workflows de n8n listos para importar: WhatsApp, CRM, IA y más.",
-    url: "https://flujoxai.com/recursos",
+    url: "/recursos",
     siteName: "FlujoxAI",
   },
 };
