@@ -12,11 +12,12 @@ export const metadata: Metadata = {
     "claude code skills",
     "FlujoxAI prompts",
   ],
+  alternates: { canonical: "/prompts/auditor-skills" },
   openGraph: {
     title: "Auditor de Skills de IA — Prompt gratis de FlujoxAI",
     description:
       "Revisa si un skill es seguro ANTES de instalarlo. Copia el prompt y pégalo en tu IA.",
-    url: "https://flujoxai.com/prompts/auditor-skills",
+    url: "/prompts/auditor-skills",
     siteName: "FlujoxAI",
   },
 };

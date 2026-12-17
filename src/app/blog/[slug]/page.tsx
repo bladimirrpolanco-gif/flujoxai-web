@@ -8,6 +8,7 @@ import { AdPlaceholder } from '@/components/ad-placeholder';
 import { ShareButton } from '@/components/share-button';
 import { CommentsSection } from '@/components/comments-section';
 import { sanitizeRichTextHtml } from '@/lib/sanitize-html';
+import { SITE_URL } from '@/lib/site';
 import { User, Calendar, ChevronRight, Tag, Share2 } from 'lucide-react';
 
 export const revalidate = 0;
@@ -36,10 +37,12 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
     title: pageTitle,
     description: post.excerpt,
     keywords: pageKeywords,
+    alternates: { canonical: `/blog/${slug}` },
     openGraph: {
       title: pageTitle,
       description: post.excerpt,
       type: 'article',
+      url: `/blog/${slug}`,
     },
   };
 }
@@ -166,7 +169,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                   Comparte este artículo
                 </p>
                 <div>
-                  <ShareButton title={post.title} url={`https://flujoxai.com/blog/${post.slug}`} />
+                  <ShareButton title={post.title} url={`${SITE_URL}/blog/${post.slug}`} />
                 </div>
               </div>
 

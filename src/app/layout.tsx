@@ -4,17 +4,19 @@ import { ThemeProvider } from "@/components/theme-provider";
 import { AnalyticsSensor } from "@/components/analytics-sensor";
 import { CookieBanner } from "@/components/cookie-banner";
 import Script from "next/script";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://flujoxai.com"),
+  metadataBase: new URL(SITE_URL),
   title: "FlujoxAI - Automatización Empresarial con Inteligencia Artificial",
   description: "Potencia tu negocio con agentes de IA especializados en WhatsApp, Instagram y procesos empresariales.",
   keywords: ["automatización con IA", "chatbot", "agente ai", "chatbots WhatsApp", "inteligencia artificial", "ia", "servicios de automatización", "FlujoxAI"],
   authors: [{ name: "FlujoxAI" }],
+  alternates: { canonical: "/" },
   openGraph: {
     title: "FlujoxAI - Automatización Empresarial con IA",
     description: "Agentes de IA que atienden tu negocio 24/7.",
-    url: "https://flujoxai.com",
+    url: "/",
     siteName: "FlujoxAI",
     locale: "es_DO",
     type: "website",
