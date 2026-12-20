@@ -618,6 +618,19 @@ export default function RecursosPage() {
         </div>
       </section>
 
+      <section aria-labelledby="guia-orden" className="px-4 pb-10">
+        <div className="mx-auto flex max-w-6xl flex-col gap-5 rounded-2xl border border-primary/25 bg-primary/5 p-6 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <p className="mb-2 text-sm font-semibold text-primary">Guía gratuita · PDF</p>
+            <h2 id="guia-orden" className="text-xl font-bold text-foreground">Cómo ordenar un proceso antes de automatizarlo</h2>
+            <p className="mt-2 text-sm text-muted-foreground">Tres pasos para detectar cuellos de botella y una plantilla para mapear tu proceso.</p>
+          </div>
+          <Link href="/recursos/orden" className="inline-flex w-fit shrink-0 items-center gap-2 rounded-full bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:opacity-90">
+            <FileText aria-hidden="true" className="h-4 w-4" /> Ver la guía
+          </Link>
+        </div>
+      </section>
+
       {/* ── FILTERS ── */}
       <section className="sticky top-16 z-40 bg-background/80 backdrop-blur-xl border-b border-border/40 py-4 px-4">
         <div className="max-w-6xl mx-auto space-y-4">
