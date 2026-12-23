@@ -618,6 +618,19 @@ export default function RecursosPage() {
         </div>
       </section>
 
+      <section aria-labelledby="guia-claude" className="px-4 pb-5">
+        <div className="mx-auto flex max-w-6xl flex-col gap-5 rounded-2xl border border-primary/25 bg-primary/5 p-6 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <p className="mb-2 text-sm font-semibold text-primary">Guía gratuita · PDF</p>
+            <h2 id="guia-claude" className="text-xl font-bold text-foreground">Claude 5.6: ¿Opus o Sonnet?</h2>
+            <p className="mt-2 text-sm text-muted-foreground">Qué modelo usar para cada tarea de tu negocio y 5 prompts listos para copiar.</p>
+          </div>
+          <Link href="/recursos/claude" className="inline-flex w-fit shrink-0 items-center gap-2 rounded-full bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:opacity-90">
+            <FileText aria-hidden="true" className="h-4 w-4" /> Ver la guía
+          </Link>
+        </div>
+      </section>
+
       <section aria-labelledby="guia-agentes" className="px-4 pb-5">
         <div className="mx-auto flex max-w-6xl flex-col gap-5 rounded-2xl border border-primary/25 bg-primary/5 p-6 sm:flex-row sm:items-center sm:justify-between">
           <div>
